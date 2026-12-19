@@ -1,0 +1,9 @@
+{
+  "name": "TerrainFlow",
+  "version_number": "0.3.0",
+  "website_url": "https://github.com/rug243/Valheim-TerrainFlow",
+  "description": "Reduce stutter as you travel across heavily reshaped terrain. Client-only mod for single-player and joining dedicated servers. No server install needed.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360"
+  ]
+}
